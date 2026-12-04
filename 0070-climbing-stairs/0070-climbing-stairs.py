@@ -1,5 +1,5 @@
-class Solution(object):
-    def climbStairs(self, n):
+class Solution:
+    def climbStairs(self, n: int) -> int:
         if n < 3 :
             return n
         f=1
@@ -9,7 +9,4 @@ class Solution(object):
             c =f+s
             f =s 
             s=c
-        return c
-
-        
-        
+        return c 
